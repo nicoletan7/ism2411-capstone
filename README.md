@@ -27,4 +27,4 @@ Run the script:
     python capstone_nicole.py
 
 ## AI Disclosure
-I used ChatGPT to assist with generating Python code, data cleaning, troubleshooting errors, performing calculations, creating visualizations, and refining my report and presentation.
+I used Chatgpt to help with debugging and syntax errors.
